@@ -37,7 +37,8 @@ Retained agents:
 
 ## Repo Layout
 
-- `plugins/compound-engineering/` -- the shipped plugin
+- `skills/` -- core workflow skills
+- `plugins/compound-engineering/` -- the shipped plugin (agents and metadata)
 - `docs/` -- active reference material for the narrowed plugin
 - `docs/archive/` -- historical material for removed skills, agents, and old packaging flows
 

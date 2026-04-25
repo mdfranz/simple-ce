@@ -22,7 +22,7 @@
     "knowledge-management",
     "image-generation"
   ],
-  "skills": "./skills/",
+  "skills": "../../skills/",
   "interface": {
     "displayName": "Compound Engineering",
     "shortDescription": "Focused compound-engineering core for planning, execution, review, and learnings capture.",

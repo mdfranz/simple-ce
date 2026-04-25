@@ -54,15 +54,14 @@ Retained agents:
 agents/
   ce-*.agent.md
 
-skills/
-  ce-*/SKILL.md
+(Note: skills/ has moved to the repo root)
 ```
 
 The filesystem is the source of truth for shipped components. If a skill or agent is removed from the product, remove its directory or file rather than leaving it undocumented.
 
 ## Skill Checklist
 
-- `name:` matches the directory name
+- `name:` matches the directory name (in the root `skills/` directory)
 - `description:` says what the skill does and when to use it
 - references stay inside the same skill directory
 - agent names use bare `ce-<name>` form

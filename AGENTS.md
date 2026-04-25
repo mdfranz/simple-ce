@@ -39,7 +39,8 @@ Retained agents:
 
 ## Directory Layout
 
-- `plugins/compound-engineering/` -- plugin source
+- `skills/` -- core workflow skills
+- `plugins/compound-engineering/` -- plugin source (agents and metadata)
 - `docs/brainstorms/` -- active requirements docs for retained components
 - `docs/plans/` -- active implementation plans for retained components
 - `docs/solutions/` -- active reusable solutions/patterns
@@ -58,6 +59,6 @@ Retained agents:
 ## Commit Conventions
 
 - Use conventional prefixes by intent: `feat:`, `fix:`, `docs:`, `refactor:`, etc.
-- Product changes under `plugins/*/skills/`, `plugins/*/agents/`, or plugin metadata are not `docs:` changes just because they are Markdown files.
+- Product changes under `skills/`, `plugins/*/agents/`, or plugin metadata are not `docs:` changes just because they are Markdown files.
 - Include a useful scope when possible, usually the skill/agent/plugin area being changed.
 - Do not use breaking-change markers without explicit confirmation.
