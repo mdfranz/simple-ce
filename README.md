@@ -1,40 +1,48 @@
-# Compound Engineering Skills & Agents
+# Simple Compound Engineering
 
-AI skills and agents that make each unit of engineering work easier than the last.
+Simple-CE is a narrowed version of the original Compound Engineering plugin. This repo keeps the core workflow only: requirements dialogue, planning, execution, debugging, code review, git handoff, and learnings capture.
 
-## Philosophy
+## Current Inventory
 
-**Each unit of engineering work should make subsequent units easier -- not harder.**
+| Component | Count |
+|-----------|-------|
+| Primary skills | 8 |
+| Internal helper skills | 1 |
+| Agents | 7 |
 
-Traditional development accumulates technical debt. Every feature adds complexity. Every bug fix leaves behind local knowledge someone has to rediscover. The codebase gets larger, context gets harder to hold, and the next change becomes slower.
+Primary skills:
 
-Compound engineering inverts this. 80% is in planning and review, 20% is in execution:
+- `ce-brainstorm`
+- `ce-plan`
+- `ce-work`
+- `ce-debug`
+- `ce-code-review`
+- `ce-commit`
+- `ce-commit-push-pr`
+- `ce-compound`
 
-- Plan thoroughly before writing code
-- Review to catch issues and calibrate judgment
-- Codify knowledge so it is reusable
-- Keep quality high so future changes are easy
+Internal helper:
 
-The point is leverage, not ceremony. A good brainstorm sharpens the plan. A good plan makes execution smaller. A good review catches the pattern, not just the bug. A good compound note means the next agent doesn't rediscover the same lesson.
+- `ce-pr-description` -- used by `ce-commit-push-pr`
 
-## What's Here
+Retained agents:
 
-This repo contains the **compound-engineering** plugin: 50+ agents and 35+ skills for planning, implementation, review, and learning in software engineering.
+- `ce-correctness-reviewer`
+- `ce-maintainability-reviewer`
+- `ce-project-standards-reviewer`
+- `ce-testing-reviewer`
+- `ce-learnings-researcher`
+- `ce-repo-research-analyst`
+- `ce-git-history-analyzer`
 
-- **`plugins/compound-engineering/agents/`** — ce-* agents (review, research, design, workflow)
-- **`plugins/compound-engineering/skills/`** — ce-* skills (brainstorm, plan, work, debug, code-review, etc.)
-- **`docs/`** — specs, plans, and reference docs
+## Repo Layout
 
-## Using Compound Engineering
+- `plugins/compound-engineering/` -- the shipped plugin
+- `docs/` -- active reference material for the narrowed plugin
+- `docs/archive/` -- historical material for removed skills, agents, and old packaging flows
 
-**For Gemini CLI:** This repo is managed by [skillzeug](https://github.com/mdfranz/skillzeug), which handles deployment and setup.
+## Notes
 
-For other platforms, visit the [Compound Engineering marketplace repository](https://github.com/EveryInc/compound-engineering-plugin).
+This repo is managed as plugin content, not as the original upstream monorepo. Historical release/build references from upstream are intentionally not authoritative here.
 
-## Full Reference
-
-See [`plugins/compound-engineering/README.md`](plugins/compound-engineering/README.md) for the complete skill and agent inventory.
-
-## License
-
-[MIT](LICENSE)
+See [plugins/compound-engineering/README.md](plugins/compound-engineering/README.md) for the plugin-facing inventory and usage notes.

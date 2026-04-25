@@ -1,7 +1,7 @@
 {
   "name": "compound-engineering",
   "version": "3.1.0",
-  "description": "AI-powered development tools for code review, research, design, and workflow automation.",
+  "description": "Focused compound-engineering core for brainstorming, planning, execution, review, git handoff, and learnings capture.",
   "author": {
     "name": "Kieran Klaassen",
     "email": "kieran@every.to",
@@ -25,8 +25,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Compound Engineering",
-    "shortDescription": "AI-powered development tools for code review, research, design, and workflow automation.",
-    "longDescription": "Compound Engineering is a suite of skills and agents that make each unit of engineering work easier than the last. Brainstorm requirements, plan implementations, review code with specialized reviewers, research institutional learnings, and capture solved problems so future work benefits. Skills install natively via Codex; for the full experience with specialized review and research agents, run the companion Bun converter after install (see README).",
+    "shortDescription": "Focused compound-engineering core for planning, execution, review, and learnings capture.",
+    "longDescription": "Compound Engineering is a narrowed workflow plugin centered on the core engineering loop: brainstorm requirements, plan the implementation, execute the work, debug failures, review changes with a compact reviewer panel, ship through git, and capture reusable learnings.",
     "developerName": "Every",
     "category": "Coding",
     "capabilities": [
@@ -36,9 +36,9 @@
     ],
     "websiteURL": "https://every.to/source-code/my-ai-had-already-fixed-the-code-before-i-saw-it",
     "defaultPrompt": [
-      "/ce-brainstorm a new feature",
+      "/ce-brainstorm clarify this feature",
       "/ce-plan the implementation",
-      "/ce-code-review my changes"
+      "/ce-work execute the plan"
     ],
     "screenshots": []
   }

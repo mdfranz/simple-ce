@@ -1,26 +1,35 @@
 # Project: Simple Compound Engineering (Simple-CE)
 
 ## Purpose
-Simple-CE is a refined and streamlined version of the [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin). The goal of this project is to provide a lightweight, focused repository that prioritizes the core **compound-engineering** skills and agents while removing the overhead of the larger original ecosystem.
 
-This project is designed to be managed and deployed via [skillzeug](https://github.com/mdfranz/skillzeug), making it easier to run these powerful engineering tools locally and across various AI IDEs (Claude Code, Gemini CLI, Cursor, etc.).
+Simple-CE is a focused fork of the original Compound Engineering plugin. It keeps the core engineering loop and removes the surrounding specialist catalog, beta workflows, and platform-specific extras.
 
-## Credits
-This project is a fork of the original [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin) created by Every. We give full credit to the original authors for the philosophy, design, and implementation of the 50+ agents and 40+ skills that form the heart of this toolset.
+The retained workflow is:
 
-## Key Differences from Main/Upstream
-This repository (specifically the `first-refactor-local-run` branch) has undergone a significant refactor to optimize for local use and focus on the core plugin:
+1. `ce-brainstorm` for requirements dialogue
+2. `ce-plan` for implementation planning
+3. `ce-work` for execution
+4. `ce-debug` for root-cause analysis
+5. `ce-code-review` for core review coverage
+6. `ce-commit` or `ce-commit-push-pr` for git handoff
+7. `ce-compound` for durable learnings
 
-1. **Lightweight Core**: Removed over 28,000 lines of code and configuration, including:
-   - Peripheral plugins (e.g., `coding-tutor`).
-   - CLI source code and legacy converters.
-   - Extensive test fixtures and CI/CD workflows (`.github`).
-   - Redundant documentation and project-level management files (`package.json`, `bun.lock`).
-2. **Plugin-First Structure**: The repository is now centered around `plugins/compound-engineering/`, which contains the full suite of `ce-*` agents and skills.
-3. **Optimized for Portability**: By stripping away the build system and multi-plugin management of the original repo, this version is easier to sync, install, and modify for custom local engineering workflows.
-4. **Focused on `ce-setup`**: Retains the core interactive setup flow to diagnose environments and bootstrap project configurations.
+Supporting agents are limited to the four always-on reviewers plus three research/history helpers:
+
+- `ce-correctness-reviewer`
+- `ce-maintainability-reviewer`
+- `ce-project-standards-reviewer`
+- `ce-testing-reviewer`
+- `ce-learnings-researcher`
+- `ce-repo-research-analyst`
+- `ce-git-history-analyzer`
+
+## Repo Shape
+
+This branch is already stripped down relative to upstream: there is no full build/test/release monorepo scaffolding. The plugin content under `plugins/compound-engineering/` is the product.
+
+Historical documents for removed components are preserved under `docs/archive/` so prior design work is not lost, but they are no longer active product scope.
 
 ## Philosophy
-We maintain the core philosophy of the original project: **Each unit of engineering work should make subsequent units easier.** 
 
-By focusing on high-leverage planning, review, and documentation through specialized AI agents, we aim to invert the traditional accumulation of technical debt into a compounding gain in productivity and quality.
+The core idea is unchanged: each unit of engineering work should make the next one easier. The difference is scope discipline. This repo now optimizes for a small, coherent compound-engineering loop rather than a broad marketplace catalog.

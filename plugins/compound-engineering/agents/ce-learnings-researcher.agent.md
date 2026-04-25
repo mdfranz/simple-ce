@@ -243,8 +243,9 @@ When no relevant learnings are found, say so explicitly, include the search cont
 
 This agent is invoked by:
 
-- `/ce-plan` — to inform planning with institutional knowledge and add depth during confidence checking
-- `/ce-code-review`, `/ce-optimize`, `/ce-ideate` — to surface prior learnings relevant to the change, optimization target, or ideation topic
+- `/ce-plan` — to inform implementation planning with institutional knowledge
+- `/ce-code-review` — to surface prior learnings relevant to the current diff
+- `/ce-compound` — to find overlapping or adjacent solution notes before writing a new one
 - Standalone invocation before starting work in a documented area
 
 Output is consumed as prose — no downstream caller parses specific field labels out of it — so prioritize distilled, actionable takeaways over structural rigor.

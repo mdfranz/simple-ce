@@ -2,7 +2,7 @@
   "name": "compound-engineering",
   "displayName": "Compound Engineering",
   "version": "3.1.0",
-  "description": "AI-powered development tools for code review, research, design, and workflow automation.",
+  "description": "Focused compound-engineering core for brainstorming, planning, execution, review, git handoff, and learnings capture.",
   "author": {
     "name": "Kieran Klaassen",
     "email": "kieran@every.to",
